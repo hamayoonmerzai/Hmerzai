@@ -15,6 +15,18 @@ I work on professional websites, online stores, database systems, digital invita
 | Digital invitation | Animated envelope, decorative motion, audio and mobile experience; no private event information | [Live demo](https://hmerzai-portfolio.netlify.app/invitation-demo/) |
 | MFUMS | Membership, dues, payment tracking and reporting system; public demo uses synthetic data only | [Interactive demo](https://hmerzai-portfolio.netlify.app/database-demo/) · [Demo source](./database-demo/index.html) |
 
+## Downloadable evaluation templates
+
+| Template | What you can try | Source and guide |
+|---|---|---|
+| Bilingual business website | Responsive design, English/Dari, introductory services, enquiry email | [Instructions](./business-website-demo/) · [HTML source](./business-website-demo/index.html) |
+| Animated digital invitation | Opening envelope, decorative motion, local audio selection | [Instructions](./invitation-demo/) · [HTML source](./invitation-demo/index.html) |
+| Membership management demo | Synthetic records, payment tracking, search, dashboard, CSV export | [Instructions](./database-demo/) · [HTML source](./database-demo/index.html) |
+
+Download the HTML file and open it locally for evaluation. All three are independently created examples, not the original client project source. For a tailored deployable version, request a quote.
+
+[How to order and request a quotation](./ORDERING.md)
+
 ## Services & commissioning
 
 - Responsive website design, WordPress and online stores
@@ -37,6 +49,6 @@ I work on professional websites, online stores, database systems, digital invita
 
 برای ساخت ویب‌سایت شرکتی، فروشگاه آنلاین، سیستم مدیریتی، کارت دعوت دیجیتال، ترجمه اسناد و همکاری تخنیکی، از طریق واتساپ یا ایمیل با من تماس بگیرید.
 
-نمونه‌ها برای معرفی کیفیت کار و بررسی امکانات ارائه شده‌اند. معلومات محرم مشتریان و اعضای سیستم‌ها نشر نشده است. سفارش نسخه اختصاصی، نرخ و شرایط استفاده تجارتی از طریق تماس مستقیم تعیین می‌شود.
+سه نمونه قابل دانلود برای طراحی ویب‌سایت دوزبانه، کارت دعوت انیمیشنی و داشبورد مدیریتی در بخش نمونه‌ها در بالا قرار دارد. [راهنمای سفارش و دریافت نرخ](./ORDERING.md). نمونه‌ها برای معرفی کیفیت کار و بررسی امکانات ارائه شده‌اند. معلومات محرم مشتریان و اعضای سیستم‌ها نشر نشده است. سفارش نسخه اختصاصی، نرخ و شرایط استفاده تجارتی از طریق تماس مستقیم تعیین می‌شود.
 
 [ویب‌سایت رسمی](https://hmerzai-portfolio.netlify.app/) · [درخواست نرخ و سفارش](https://hmerzai-portfolio.netlify.app/#contact)
