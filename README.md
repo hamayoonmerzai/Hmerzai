@@ -29,6 +29,18 @@ Download the HTML file and open it locally for evaluation. All three are indepen
 
 ## Services & commissioning
 
+[Professional GitHub profile](https://github.com/hamayoonmerzai) · [Recruitment profile (English)](https://hmerzai-portfolio.netlify.app/en/career/) · [پروفایل استخدام (دری)](https://hmerzai-portfolio.netlify.app/career/)
+
+Explore detailed service pages and request customized work:
+
+- [Web development](https://hmerzai-portfolio.netlify.app/en/services/web-design/)
+- [Database systems](https://hmerzai-portfolio.netlify.app/en/services/database-systems/)
+- [Digital invitations](https://hmerzai-portfolio.netlify.app/en/services/digital-invitations/)
+- [Dari–English translation](https://hmerzai-portfolio.netlify.app/en/services/translation/)
+- [IT and AI-assisted workflows](https://hmerzai-portfolio.netlify.app/en/services/it-ai/)
+- [Administration and HR support](https://hmerzai-portfolio.netlify.app/en/services/administration/)
+
+
 - Responsive website design, WordPress and online stores
 - Database design, administrative management systems and reporting dashboards
 - Digital invitations, guest-link workflows and animation
